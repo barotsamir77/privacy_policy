@@ -3,7 +3,7 @@
 Public Privacy Policy page for the **Chat Direct** mobile app (Android & iOS).
 
 - **Live URL:** https://barotsamir77.github.io/privacy_policy/
-- **Package ID:** `com.vsapp.whatsappchat.whatsapp_chat_application`
+- **Package ID:** `com.vsapp.whatsappchat.application`
 - **Developer:** Samir Barot (`barot.samir77@gmail.com`)
 
 ## Summary
