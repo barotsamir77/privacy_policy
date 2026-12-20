@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Budget Buddy: Offline Expenses</title>
+  <style>
+    :root {
+      --primary: #0288d1;
+      --primary-dark: #01579b;
+      --bg: #f2f7fb;
+      --card: #ffffff;
+      --text: #102027;
+      --muted: #546e7a;
+      --border: #dbe7f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #29b6f6, var(--primary-dark));
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 1rem;
+    }
+    main {
+      max-width: 820px;
+      margin: -24px auto 48px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 24px rgba(1, 87, 155, 0.08);
+    }
+    h2 {
+      color: var(--primary-dark);
+      font-size: 1.2rem;
+      margin: 26px 0 8px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2:first-of-type { margin-top: 8px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 6px; }
+    .meta {
+      display: inline-block;
+      background: #e1f5fe;
+      color: var(--primary-dark);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Budget Buddy — Offline Expenses</h1>
+    <p>Privacy Policy</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="meta">Effective Date: December 20, 2026 &nbsp;|&nbsp; Package: com.vsapp.budgetbuddy</div>
+
+      <p>
+        <strong>Budget Buddy — Offline Expenses</strong> ("we", "our", or "the app") is built as a
+        privacy-first, <strong>100% offline personal expense tracker</strong>. This Privacy Policy explains
+        how your information is handled when you use the app.
+      </p>
+
+      <h2>1. Data We Collect</h2>
+      <p>
+        We do <strong>not</strong> collect, sell, rent, or transmit your personal or financial data to our
+        own servers. We do not operate a backend database for your transactions.
+      </p>
+      <ul>
+        <li>No account registration is required to use the app.</li>
+        <li>No third-party advertising SDKs are used.</li>
+        <li>No behavioral analytics or tracking cookies are used.</li>
+      </ul>
+
+      <h2>2. Local On-Device Storage</h2>
+      <p>
+        All data you enter — including income, expenses, budgets, categories, wallets, transfers,
+        recurring schedules, split expenses, notes, and app preferences — is stored locally in an
+        SQLite database on your device.
+      </p>
+      <p>
+        If you enable <strong>App Lock (PIN / Biometrics)</strong>, your PIN hash is stored securely
+        using Android's encrypted storage (<code>flutter_secure_storage</code>) and is never included
+        in backups.
+      </p>
+
+      <h2>3. Optional Google Drive Backup &amp; Restore</h2>
+      <p>
+        If you choose to sign in with Google and use Backup &amp; Restore:
+      </p>
+      <ul>
+        <li>
+          The app requests only the restricted <code>https://www.googleapis.com/auth/drive.appdata</code>
+          scope.
+        </li>
+        <li>
+          Backups are stored solely in your own private Google Drive <strong>App Data folder</strong>,
+          which cannot be browsed or accessed by other apps or by us.
+        </li>
+        <li>
+          You may optionally protect your backup archive with a password using <strong>AES-256</strong>
+          encryption before it is uploaded.
+        </li>
+        <li>
+          We never read, copy, or access your other Google Drive files.
+        </li>
+      </ul>
+      <p>
+        Google's handling of your Google account and Drive storage is governed by the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
+          Google Privacy Policy
+        </a>.
+      </p>
+
+      <h2>4. Permissions We May Request</h2>
+      <ul>
+        <li>
+          <strong>Notifications:</strong> Used solely for optional local daily expense reminders and
+          budget threshold alerts (80% / 100%).
+        </li>
+        <li>
+          <strong>Biometrics:</strong> Used solely to unlock the app locally if you enable App Lock.
+        </li>
+        <li>
+          <strong>Camera / Photos (Optional):</strong> Used only when you attach a receipt image to a
+          transaction. Images remain on your device unless you include them in your own backup.
+        </li>
+      </ul>
+
+      <h2>5. Export &amp; Sharing</h2>
+      <p>
+        When you export reports as CSV or PDF files, the files are generated locally on your device
+        and shared only with the destination you explicitly choose via the system share sheet.
+      </p>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        You have full control over your data at all times. You can delete all transactions, budgets,
+        transfers, recurring items, templates, and split records from
+        <strong>Settings → Delete All Data</strong>, uninstall the app to remove local data, and
+        revoke Google Drive access from your Google Account security settings.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        The app does not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>8. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any updates will be published on this
+        page with a revised effective date.
+      </p>
+
+      <h2>9. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or the app, please contact the developer via
+        the repository at
+        <a href="https://github.com/barotsamir77/privacy_policy" target="_blank" rel="noopener noreferrer">
+          github.com/barotsamir77/privacy_policy
+        </a>.
+      </p>
+
+      <footer>
+        &copy; 2026 Budget Buddy — Offline Expenses (com.vsapp.budgetbuddy)
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
